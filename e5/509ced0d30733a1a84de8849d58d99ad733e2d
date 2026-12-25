@@ -1,0 +1,19 @@
+remappings.txt
+  s_f101d821e04b18::t_5d2aaac1b1c3ae 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e5509ced0d30733a1a84de8849d58d99ad733e2d",
+  "prompts": {},
+  "sessions": {
+    "s_f101d821e04b18": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6188a2a-9590-41e3-b6c1-0a968f090643",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AyushKaul <ayushk.kaul3@gmail.com>"
+    }
+  }
+}
